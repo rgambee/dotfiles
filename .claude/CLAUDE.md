@@ -16,8 +16,8 @@ commits. Ten files expressing one idea are one commit.
 Specifics:
 
 1. Renames, moves, and reformatting never share a commit with a behavior change.
-2. Add a function, class or dependency in the commit that first uses it. Remove
-   it in the commit after its last use.
+2. Add a function, class or dependency before the commit that first uses it.
+   Remove it in the commit after its last use.
 3. Optimize for reviewabilty, not tool efficiency. Editing the same file across
    five successive commits is expected and fine.
 
