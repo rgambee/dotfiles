@@ -120,6 +120,7 @@ fi
 stty -ixon
 
 export PAGER="/usr/bin/moor"
+export SSH_AUTH_SOCK="${SSH_AUTH_SOCK:-$XDG_RUNTIME_DIR/openssh_agent}"
 
 # Git aliases
 alias gs="git status -sb"
