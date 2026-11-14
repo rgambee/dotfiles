@@ -4,3 +4,5 @@ if status is-interactive
 end
 
 test -n "$SSH_AUTH_SOCK"; or set -gx SSH_AUTH_SOCK $XDG_RUNTIME_DIR/openssh_agent
+set -gx EDITOR /usr/bin/vim
+set -gx PAGER /usr/bin/moor
