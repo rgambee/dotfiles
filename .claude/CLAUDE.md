@@ -59,6 +59,19 @@ Similarly, use `uv` to install dependencies.
 When inside a project with a `pyproject.toml` file, use `uv add`.
 Otherwise, use `uv --with=<package>`. Never use `pip` directly.
 
+## Automated Checks
+
+This machine is a lightweight VPC with limited resources.
+
+Generally speaking, it's ok for you to run the following checks:
+- Formatters and linters: Ruff, Biome
+- Unit tests: Pytest and Vitest
+
+By default, please leave these checks for the user to run unless they say otherwise:
+- Type checks: (based)pyright, TypeScript compiler
+- Builds
+- Integration tests
+
 ## Scratchpad
 
 Files in the scratchpad are not easily discoverable by the user. Prefer to put
