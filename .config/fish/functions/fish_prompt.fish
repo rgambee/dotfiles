@@ -1,6 +1,6 @@
 function fish_prompt
     # This is a based on the simple prompt. It looks like
-    # /path/to/dir (branch|status) $
+    # user@host:/path/to/dir (branch|status) $
     # with the path shortened and colored
     # and a "#" instead of a "$" when run as root.
     set -l symbol '$ '
@@ -11,7 +11,10 @@ function fish_prompt
         and set color $fish_color_cwd_root
     end
 
-    #echo -n $USER@$hostname:
+    set_color --bold cyan
+    echo -n $USER@(prompt_hostname)
+    set_color normal
+    echo -n :
 
     set_color $color
     echo -n (prompt_pwd)
