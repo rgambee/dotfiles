@@ -1,3 +1,3 @@
 function trash
-     mv -nv $argv ~/.Trash
+    gio trash $argv
 end
