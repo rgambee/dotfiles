@@ -533,7 +533,7 @@ function __fish_git_prompt_operation_branch_bare --description "fish_git_prompt 
                     set branch unknown
                 end
             end
-            set branch "($branch)"
+            # set branch "($branch)"
         end
     end
 
