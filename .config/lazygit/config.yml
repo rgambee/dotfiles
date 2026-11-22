@@ -2,3 +2,5 @@ git:
   pagers:
     - pager: delta --paging=never --line-numbers
   autoStageResolvedConflicts: false
+os:
+  copyToClipboardCmd: 'printf "%s" {{text}} | kitten clipboard'
