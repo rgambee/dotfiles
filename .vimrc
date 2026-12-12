@@ -15,9 +15,8 @@ filetype on
 " Enable syntax highlighting
 syntax on
 
-" Highlight cursor line and column
+" Highlight curent line
 set cursorline
-set cursorcolumn
 
 " Highlight all search results
 set hlsearch
